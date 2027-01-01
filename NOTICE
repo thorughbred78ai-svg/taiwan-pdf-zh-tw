@@ -1,0 +1,14 @@
+PDF 編輯器（非官方台灣繁體中文版）— NOTICE
+========================================
+
+本專案為非官方台灣繁體中文版，與 Puter Technologies Inc. 無隸屬關係，
+亦未獲其背書。Puter 為其各自權利人之商標。
+
+上游程式碼：Puter PDF Editor（HeyPuter/everything 之 src/pdf），
+採 AGPL-3.0-only 授權，授權全文見 LICENSE。
+
+本版變更：介面字串台灣繁體中文化（zh-TW 預設，?lang=en 為英文）、
+移除 Plausible 分析與 canonical 連結、非官方標示與本聲明。
+
+原始碼：https://github.com/thorughbred78ai-svg/taiwan-pdf-zh-tw
+（repo 建立與否以實際發布為準；本機未提交版本僅供檢視。）
